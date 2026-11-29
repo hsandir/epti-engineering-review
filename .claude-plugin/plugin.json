@@ -1,0 +1,36 @@
+{
+  "name": "epti-engineering-review",
+  "displayName": "Enterprise Phase Transition Inspection",
+  "license": "MIT",
+  "version": "0.4.2",
+  "description": "EPTI (Enterprise Phase Transition Inspection) guides engineering work from change to release. It selects a review profile, audits the relevant parts of 22 engineering domains, and reports the evidence for each finding and delivery decision.",
+  "author": {
+    "name": "Hakan Sandir"
+  },
+  "homepage": "https://github.com/hsandir/epti",
+  "repository": "https://github.com/hsandir/epti-engineering-review",
+  "documentationUrl": "https://github.com/hsandir/epti-engineering-review#readme",
+  "supportUrl": "https://github.com/hsandir/epti/issues",
+  "privacyPolicyUrl": "https://github.com/hsandir/epti/blob/v2/PRIVACY.md",
+  "keywords": [
+    "audit",
+    "code-review",
+    "execution-policy",
+    "verification",
+    "rulebook"
+  ],
+  "userConfig": {
+    "default_profile": {
+      "type": "string",
+      "title": "Default profile",
+      "description": "Profile used when a request does not name one. auto selects FAST, STANDARD, or DEEP from the change itself.",
+      "default": "auto"
+    },
+    "e2e_gate": {
+      "type": "string",
+      "title": "E2E delivery gate",
+      "description": "auto starts the end-to-end gate on its own before a user-visible flow across apps, services, or environments is called ready to try, and when a flow is reported failing. off runs it only on request.",
+      "default": "auto"
+    }
+  }
+}
